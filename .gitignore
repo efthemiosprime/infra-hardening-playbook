@@ -1,0 +1,77 @@
+# ----------------------------------
+# OS files
+# ----------------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ----------------------------------
+# Editor / IDE
+# ----------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+
+# ----------------------------------
+# Logs
+# ----------------------------------
+*.log
+logs/
+log/
+
+# ----------------------------------
+# Secrets (never commit these)
+# ----------------------------------
+.env
+.env.*
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+# ----------------------------------
+# Cloud / Infra artifacts
+# ----------------------------------
+*.tfstate
+*.tfstate.*
+.terraform/
+terraform.tfvars
+*.retry
+
+# Ansible
+*.retry
+.hosts
+.inventory
+inventory/
+
+# ----------------------------------
+# Backups & archives
+# ----------------------------------
+*.tar
+*.tar.gz
+*.zip
+*.gz
+*.bz2
+
+# ----------------------------------
+# Generated files
+# ----------------------------------
+coverage/
+tmp/
+temp/
+.cache/
+
+# ----------------------------------
+# Local overrides
+# ----------------------------------
+.local/
+local/
